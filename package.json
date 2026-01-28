@@ -1,0 +1,18 @@
+{
+  "name": "url-scraper-cli",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.3",
+    "cheerio": "^1.2.0",
+    "commander": "^14.0.2"
+  }
+}
